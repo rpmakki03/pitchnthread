@@ -107,3 +107,4 @@ npm start
 
 The application is now ready for deployment to any platform that supports Next.js.
 
+
